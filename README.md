@@ -1,4 +1,4 @@
 # sasanka-demo
 This is my first Repository Website
 <br>
-Author: Sasanka Sekhar PandA
+Author: Sasanka Sekhar Panda
